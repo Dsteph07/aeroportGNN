@@ -1,0 +1,16 @@
+method,k,hits,precision_at_k,csv
+GCN (log) [sage_sum],40,36,0.9,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_log_sage_sum.csv
+GCN (logz) [sage_sum],40,36,0.9,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_logz_sage_sum.csv
+GCN (log) [gcn_sum],40,34,0.85,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_log_gcn_sum.csv
+GCN (logz) [gcn_sum],40,34,0.85,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_logz_gcn_sum.csv
+GCN (raw) [gcn_sum],40,31,0.775,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_raw_gcn_sum.csv
+GCN (logz) [gcn],40,28,0.7,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_logz_gcn.csv
+GCN (raw) [sage_mean],40,27,0.675,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_raw_sage_mean.csv
+GCN (log) [gcn],40,27,0.675,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_log_gcn.csv
+MLP (raw),40,27,0.675,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_mlp_raw.csv
+MLP (log),40,27,0.675,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_mlp_log.csv
+MLP (logz),40,27,0.675,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_mlp_logz.csv
+GCN (log) [sage_mean],40,26,0.65,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_log_sage_mean.csv
+GCN (logz) [sage_mean],40,26,0.65,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_logz_sage_mean.csv
+GCN (raw) [gcn],40,25,0.625,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_raw_gcn.csv
+GCN (raw) [sage_sum],40,24,0.6,/Users/myriam/Desktop/Bio-Inspired Machine Learning /gnn/output/artifacts/top40_node_anomalies_gcn_raw_sage_sum.csv

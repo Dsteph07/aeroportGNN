@@ -1,0 +1,1415 @@
+{
+  "Lagos|NIGERIA": {
+    "city": "Lagos",
+    "country": "NIGERIA",
+    "lang": "en",
+    "title": "Lagos",
+    "pageid": 85232,
+    "qid": "Q8673",
+    "population": 15070000.0
+  },
+  "Istanbul|TURKEY": {
+    "city": "Istanbul",
+    "country": "TURKEY",
+    "lang": "en",
+    "title": "Istanbul",
+    "pageid": 3391396,
+    "qid": "Q406",
+    "population": 15655924.0
+  },
+  "Shanghai|CHINA": {
+    "city": "Shanghai",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Shanghai",
+    "pageid": 27643,
+    "qid": "Q8686",
+    "population": 24870895.0
+  },
+  "Mumbai|INDIA": {
+    "city": "Mumbai",
+    "country": "INDIA",
+    "lang": "en",
+    "title": "Mumbai",
+    "pageid": 19189,
+    "qid": "Q1156",
+    "population": 15414288.0
+  },
+  "Mexico City|M&Eacute;XICO#MEXICO": {
+    "city": "Mexico City",
+    "country": "M&Eacute;XICO#MEXICO",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Karachi|PAKISTAN": {
+    "city": "Karachi",
+    "country": "PAKISTAN",
+    "lang": "en",
+    "title": "Karachi",
+    "pageid": 17123,
+    "qid": "Q8660",
+    "population": 14910352.0
+  },
+  "Delhi|INDIA": {
+    "city": "Delhi",
+    "country": "INDIA",
+    "lang": "en",
+    "title": "Delhi",
+    "pageid": 37756,
+    "qid": "Q1353",
+    "population": 26495000.0
+  },
+  "Dhaka|BANGLADESH": {
+    "city": "Dhaka",
+    "country": "BANGLADESH",
+    "lang": "en",
+    "title": "Dhaka",
+    "pageid": 56656,
+    "qid": "Q1354",
+    "population": 16800000.0
+  },
+  "Cairo|EGYPT": {
+    "city": "Cairo",
+    "country": "EGYPT",
+    "lang": "en",
+    "title": "Cairo",
+    "pageid": 6293,
+    "qid": "Q85",
+    "population": 9606916.0
+  },
+  "Tianjin|CHINA": {
+    "city": "Tianjin",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Tianjin",
+    "pageid": 50821,
+    "qid": "Q11736",
+    "population": 13866009.0
+  },
+  "Xi An|CHINA": {
+    "city": "Xi'an",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Xi'an",
+    "pageid": 81263,
+    "qid": "Q5826",
+    "population": 12183280.0
+  },
+  "Urumqi|CHINA": {
+    "city": "Ürümqi",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Ürümqi",
+    "pageid": 199155,
+    "qid": "Q16959",
+    "population": 4054369.0
+  },
+  "Haikou|CHINA": {
+    "city": "Haikou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Haikou",
+    "pageid": 482949,
+    "qid": "Q189823",
+    "population": 2873358.0
+  },
+  "Darwin|AUSTRALIA": {
+    "city": "Darwin",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Darwin, Northern Territory",
+    "pageid": 8408,
+    "qid": "Q11568",
+    "population": 122207.0
+  },
+  "Cairns|AUSTRALIA": {
+    "city": "Cairns",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Cairns",
+    "pageid": 305553,
+    "qid": "Q189133",
+    "population": 153181.0
+  },
+  "Beijing|CHINA": {
+    "city": "Beijing",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Beijing",
+    "pageid": 18603746,
+    "qid": "Q956",
+    "population": 21893095.0
+  },
+  "Korla|CHINA": {
+    "city": "Korla",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Korla",
+    "pageid": 1400631,
+    "qid": "Q837425",
+    "population": 779352.0
+  },
+  "Ho Chi Minh City|VI&Ecirc;T_NAM#VIET_NAM,VIETNAM": {
+    "city": "Ho Chi Minh City",
+    "country": "VI&Ecirc;T NAM#VIET NAM,VIETNAM",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Adelaide|AUSTRALIA": {
+    "city": "Adelaide",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Adelaide",
+    "pageid": 1148,
+    "qid": "Q5112",
+    "population": 1245011.0
+  },
+  "Kuala Lumpur|MALAYSIA": {
+    "city": "Kuala Lumpur",
+    "country": "MALAYSIA",
+    "lang": "en",
+    "title": "Kuala Lumpur",
+    "pageid": 16854,
+    "qid": "Q1865",
+    "population": 9000280.0
+  },
+  "Hanoi|VI&Ecirc;T_NAM#VIET_NAM,VIETNAM": {
+    "city": "Hanoi",
+    "country": "VI&Ecirc;T NAM#VIET NAM,VIETNAM",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Shenzhen|CHINA": {
+    "city": "Shenzhen",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Shenzhen",
+    "pageid": 83368,
+    "qid": "Q15174",
+    "population": 17681600.0
+  },
+  "Kinshasa|CONGO,_DEMOCRATIC_PEOPLES'S_REPUBLIC": {
+    "city": "Kinshasa",
+    "country": "CONGO, DEMOCRATIC PEOPLES'S REPUBLIC",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Lima|PER&Uacute;#PERU": {
+    "city": "Lima",
+    "country": "PER&Uacute;#PERU",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Perth|AUSTRALIA": {
+    "city": "Perth",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Perth",
+    "pageid": 24355,
+    "qid": "Q3183",
+    "population": 2043762.0
+  },
+  "Tehran|IRAN": {
+    "city": "Tehran",
+    "country": "IRAN",
+    "lang": "en",
+    "title": "Tehran",
+    "pageid": 57654,
+    "qid": "Q3616",
+    "population": 8693706.0
+  },
+  "Taipei|TAIWAN": {
+    "city": "Taipei",
+    "country": "TAIWAN",
+    "lang": "en",
+    "title": "Taipei",
+    "pageid": 57648,
+    "qid": "Q1867",
+    "population": 2504731.0
+  },
+  "Brisbane|AUSTRALIA": {
+    "city": "Brisbane",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Brisbane",
+    "pageid": 192093,
+    "qid": "Q34932",
+    "population": 2706966.0
+  },
+  "Rio de Janeiro|BRAZIL": {
+    "city": "Rio de Janeiro",
+    "country": "BRAZIL",
+    "lang": "en",
+    "title": "Rio de Janeiro",
+    "pageid": 25936,
+    "qid": "Q8678",
+    "population": 6730729.0
+  },
+  "Guangzhou|CHINA": {
+    "city": "Guangzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Guangzhou",
+    "pageid": 12537,
+    "qid": "Q16572",
+    "population": 18676605.0
+  },
+  "Changsha|CHINA": {
+    "city": "Changsha",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Changsha",
+    "pageid": 203299,
+    "qid": "Q174091",
+    "population": 10047914.0
+  },
+  "Ahmedabad|INDIA": {
+    "city": "Ahmedabad",
+    "country": "INDIA",
+    "lang": "en",
+    "title": "Ahmedabad",
+    "pageid": 206337,
+    "qid": "Q1070",
+    "population": 7645000.0
+  },
+  "Abidjan|IVORY_COAST": {
+    "city": "Abidjan",
+    "country": "IVORY COAST",
+    "lang": "en",
+    "title": "Abidjan",
+    "pageid": 21371767,
+    "qid": "Q1515",
+    "population": 5616633.0
+  },
+  "Lahore|PAKISTAN": {
+    "city": "Lahore",
+    "country": "PAKISTAN",
+    "lang": "en",
+    "title": "Lahore",
+    "pageid": 125315,
+    "qid": "Q11739",
+    "population": 11126285.0
+  },
+  "Kunming|CHINA": {
+    "city": "Kunming",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Kunming",
+    "pageid": 197181,
+    "qid": "Q182852",
+    "population": 8460088.0
+  },
+  "Zhengzhou|CHINA": {
+    "city": "Zhengzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Zhengzhou",
+    "pageid": 288264,
+    "qid": "Q30340",
+    "population": 12600574.0
+  },
+  "Alexandria|USA": {
+    "city": "Alexandria",
+    "country": "United States",
+    "lang": "en",
+    "title": "Alexandria, Virginia",
+    "pageid": 18940583,
+    "qid": "Q88",
+    "population": 159467.0
+  },
+  "Sydney|CANADA": {
+    "city": "Sydney",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Sydney, Nova Scotia",
+    "pageid": 58268,
+    "qid": "Q932261",
+    "population": 29904.0
+  },
+  "Xiamen|CHINA": {
+    "city": "Xiamen",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Xiamen",
+    "pageid": 143881,
+    "qid": "Q68744",
+    "population": 5163970.0
+  },
+  "Harbin|CHINA": {
+    "city": "Harbin",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Harbin",
+    "pageid": 143373,
+    "qid": "Q42956",
+    "population": 10009854.0
+  },
+  "Chengdu|CHINA": {
+    "city": "Chengdu",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Chengdu",
+    "pageid": 170375,
+    "qid": "Q30002",
+    "population": 20937757.0
+  },
+  "Moscow|RUSSIA": {
+    "city": "Moscow",
+    "country": "RUSSIA",
+    "lang": "en",
+    "title": "Moscow",
+    "pageid": 19004,
+    "qid": "Q649",
+    "population": 13274285.0
+  },
+  "Seoul|SOUTH_KOREA": {
+    "city": "Seoul",
+    "country": "SOUTH KOREA",
+    "lang": "en",
+    "title": "Seoul",
+    "pageid": 19159283,
+    "qid": "Q8684",
+    "population": 9668465.0
+  },
+  "Jakarta|INDONESIA": {
+    "city": "Jakarta",
+    "country": "INDONESIA",
+    "lang": "en",
+    "title": "Jakarta",
+    "pageid": 16275,
+    "qid": "Q3630",
+    "population": 11135191.0
+  },
+  "Tokyo|JAPAN": {
+    "city": "Tokyo",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Tokyo",
+    "pageid": 30057,
+    "qid": "Q1490",
+    "population": 14264798.0
+  },
+  "Wuhan|CHINA": {
+    "city": "Wuhan",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Wuhan",
+    "pageid": 82138,
+    "qid": "Q11746",
+    "population": 12447718.0
+  },
+  "Hong Kong|CHINA": {
+    "city": "Hong Kong",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Hong Kong",
+    "pageid": 13404,
+    "qid": "Q8646",
+    "population": 7413070.0
+  },
+  "Nanjing|CHINA": {
+    "city": "Nanjing",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Nanjing",
+    "pageid": 21791,
+    "qid": "Q16666",
+    "population": 9314685.0
+  },
+  "Hangzhou|CHINA": {
+    "city": "Hangzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Hangzhou",
+    "pageid": 158185,
+    "qid": "Q4970",
+    "population": 11936010.0
+  },
+  "Qingdao|CHINA": {
+    "city": "Qingdao",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Qingdao",
+    "pageid": 250171,
+    "qid": "Q170322",
+    "population": 10071722.0
+  },
+  "Shenyang|CHINA": {
+    "city": "Shenyang",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Shenyang",
+    "pageid": 180264,
+    "qid": "Q11720",
+    "population": 9070093.0
+  },
+  "Chongqing|CHINA": {
+    "city": "Chongqing",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Chongqing",
+    "pageid": 171752,
+    "qid": "Q11725",
+    "population": 32054159.0
+  },
+  "Ulanhot|CHINA": {
+    "city": "Ulanhot",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Ulanhot",
+    "pageid": 7694676,
+    "qid": "Q1000383",
+    "population": 356035.0
+  },
+  "Singapore|SINGAPORE": {
+    "city": "Singapore",
+    "country": "SINGAPORE",
+    "lang": "en",
+    "title": "Singapore",
+    "pageid": 27318,
+    "qid": "Q334",
+    "population": 5866139.0
+  },
+  "Johannesburg|AUSTRALIA": {
+    "city": "Johannesburg",
+    "country": "AUSTRALIA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Okinawa|JAPAN": {
+    "city": "Okinawa",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Okinawa Prefecture",
+    "pageid": 22477,
+    "qid": "Q766445",
+    "population": 1460652.0
+  },
+  "Kochi|JAPAN": {
+    "city": "Kochi",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Kōchi Prefecture",
+    "pageid": 61761,
+    "qid": "Q134093",
+    "population": 688870.0
+  },
+  "Takamatsu|JAPAN": {
+    "city": "Takamatsu",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Takamatsu",
+    "pageid": 6793276,
+    "qid": "Q200707",
+    "population": 417814.0
+  },
+  "Matsuyama|JAPAN": {
+    "city": "Matsuyama",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Matsuyama",
+    "pageid": 6793282,
+    "qid": "Q200022",
+    "population": 516637.0
+  },
+  "Kagoshima|JAPAN": {
+    "city": "Kagoshima",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Kagoshima",
+    "pageid": 16910,
+    "qid": "Q15674",
+    "population": 594258.0
+  },
+  "Miyazaki|JAPAN": {
+    "city": "Miyazaki",
+    "country": "JAPAN",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Sapporo|JAPAN": {
+    "city": "Sapporo",
+    "country": "JAPAN",
+    "lang": "en",
+    "title": "Sapporo",
+    "pageid": 6792879,
+    "qid": "Q37951",
+    "population": 1959313.0
+  },
+  "Huangyan|CHINA": {
+    "city": "Huangyan",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Huangyan, Taizhou",
+    "pageid": 9991060,
+    "qid": "Q1027910",
+    "population": 707453.0
+  },
+  "Tunxi|CHINA": {
+    "city": "Tunxi",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Tunxi District",
+    "pageid": 5123076,
+    "qid": "Q1197911",
+    "population": 291188.0
+  },
+  "Xiangfan|CHINA": {
+    "city": "Xiangfan",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Xiangyang",
+    "pageid": 2926292,
+    "qid": "Q71284",
+    "population": 5260951.0
+  },
+  "Cheju|SOUTH_KOREA": {
+    "city": "Cheju",
+    "country": "SOUTH KOREA",
+    "lang": "en",
+    "title": "Jeju Island",
+    "pageid": 1754300,
+    "qid": "Q29151",
+    "population": 583284.0
+  },
+  "Penang|MALAYSIA": {
+    "city": "Penang",
+    "country": "MALAYSIA",
+    "lang": "en",
+    "title": "Penang",
+    "pageid": 59575,
+    "qid": "Q188096",
+    "population": 1889839.0
+  },
+  "Wuyishan|CANADA": {
+    "city": "Wuyishan",
+    "country": "CANADA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Beihai|CHINA": {
+    "city": "Beihai",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Beihai",
+    "pageid": 383485,
+    "qid": "Q210365",
+    "population": 1853227.0
+  },
+  "Qinhuangdao|CHINA": {
+    "city": "Qinhuangdao",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Qinhuangdao",
+    "pageid": 164256,
+    "qid": "Q58560",
+    "population": 3107400.0
+  },
+  "Yibin|CANADA": {
+    "city": "Yibin",
+    "country": "CANADA",
+    "lang": "fr",
+    "title": "Zigong",
+    "pageid": 1325467,
+    "qid": "Q29015",
+    "population": 2489256.0
+  },
+  "Weihai|CANADA": {
+    "city": "Weihai",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Apostolic Prefecture of Weihai",
+    "pageid": 53638709,
+    "qid": "Q620131",
+    "population": 3000000.0
+  },
+  "Luzhou|CHINA": {
+    "city": "Luzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Luzhou",
+    "pageid": 1862249,
+    "qid": "Q425492",
+    "population": 4254149.0
+  },
+  "Sanya|GUATEMALA": {
+    "city": "Sanya",
+    "country": "GUATEMALA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Fuzhou|CHINA": {
+    "city": "Fuzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Fuzhou",
+    "pageid": 241002,
+    "qid": "Q68481",
+    "population": 8291268.0
+  },
+  "Xuzhou|CHINA": {
+    "city": "Xuzhou",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Xuzhou",
+    "pageid": 930120,
+    "qid": "Q57719",
+    "population": 9083790.0
+  },
+  "Yichang|CHINA": {
+    "city": "Yichang",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Yichang",
+    "pageid": 1208851,
+    "qid": "Q71266",
+    "population": 3762407.0
+  },
+  "Luoyang|CHINA": {
+    "city": "Luoyang",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Luoyang",
+    "pageid": 166420,
+    "qid": "Q187136",
+    "population": 7056699.0
+  },
+  "Zhanjiang|CHINA": {
+    "city": "Zhanjiang",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Zhanjiang",
+    "pageid": 612392,
+    "qid": "Q59144",
+    "population": 6981236.0
+  },
+  "Yiwu|CHINA": {
+    "city": "Yiwu",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Yiwu",
+    "pageid": 1244944,
+    "qid": "Q1011138",
+    "population": 1859390.0
+  },
+  "Yinchuan|CONGO,_DEMOCRATIC_PEOPLES'S_REPUBLIC": {
+    "city": "Yinchuan",
+    "country": "CONGO, DEMOCRATIC PEOPLES'S REPUBLIC",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Guilin|CHINA": {
+    "city": "Guilin",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Guilin",
+    "pageid": 304460,
+    "qid": "Q189633",
+    "population": 4931137.0
+  },
+  "Phnom Penh|CAMBODIA": {
+    "city": "Phnom Penh",
+    "country": "CAMBODIA",
+    "lang": "en",
+    "title": "Phnom Penh",
+    "pageid": 51591,
+    "qid": "Q1850",
+    "population": 2129371.0
+  },
+  "Xining|CHINA": {
+    "city": "Xining",
+    "country": "CHINA",
+    "lang": "en",
+    "title": "Xining",
+    "pageid": 503963,
+    "qid": "Q69060",
+    "population": 2467965.0
+  },
+  "Kirkwall|UNITED_KINGDOM": {
+    "city": "Kirkwall",
+    "country": "United Kingdom",
+    "lang": "en",
+    "title": "Kirkwall",
+    "pageid": 101627,
+    "qid": "Q208329",
+    "population": 7420.0
+  },
+  "Montreal|CANADA": {
+    "city": "Montreal",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Montreal",
+    "pageid": 7954681,
+    "qid": "Q340",
+    "population": 1800055.0
+  },
+  "Ketchikan|USA": {
+    "city": "Ketchikan",
+    "country": "United States",
+    "lang": "en",
+    "title": "Ketchikan, Alaska",
+    "pageid": 105496,
+    "qid": "Q43981",
+    "population": 8192.0
+  },
+  "St Petersburg|RUSSIA": {
+    "city": "Saint Petersburg",
+    "country": "RUSSIA",
+    "lang": "en",
+    "title": "Saint Petersburg",
+    "pageid": 24320051,
+    "qid": "Q656",
+    "population": 5652922.0
+  },
+  "Bogota|COLOMBIA": {
+    "city": "Bogotá",
+    "country": "COLOMBIA",
+    "lang": "en",
+    "title": "Bogotá",
+    "pageid": 211271,
+    "qid": "Q2841",
+    "population": 8034649.0
+  },
+  "Bethel|USA": {
+    "city": "Bethel",
+    "country": "United States",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Port Vila|VANUATU": {
+    "city": "Port Vila",
+    "country": "VANUATU",
+    "lang": "en",
+    "title": "Port Vila",
+    "pageid": 57389,
+    "qid": "Q37806",
+    "population": 49034.0
+  },
+  "Dallas/Fort Worth|USA": {
+    "city": "Dallas–Fort Worth",
+    "country": "United States",
+    "lang": "en",
+    "title": "Dallas–Fort Worth metroplex",
+    "pageid": 328591,
+    "qid": "Q179295",
+    "population": 6075400.0
+  },
+  "Kwajalein|MARSHALL_ISLANDS": {
+    "city": "Kwajalein",
+    "country": "MARSHALL ISLANDS",
+    "lang": "en",
+    "title": "Kwajalein Atoll",
+    "pageid": 204244,
+    "qid": "Q309172",
+    "population": 11408.0
+  },
+  "Zurich|SWITZERLAND": {
+    "city": "Zürich",
+    "country": "SWITZERLAND",
+    "lang": "en",
+    "title": "Zurich",
+    "pageid": 40334603,
+    "qid": "Q72",
+    "population": 448664.0
+  },
+  "Dusseldorf|GERMANY": {
+    "city": "Dusseldorf",
+    "country": "GERMANY",
+    "lang": "en",
+    "title": "Düsseldorf",
+    "pageid": 65711,
+    "qid": "Q1718",
+    "population": 631217.0
+  },
+  "Thompson|CANADA": {
+    "city": "Thompson",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Thompson, Manitoba",
+    "pageid": 913185,
+    "qid": "Q991295",
+    "population": 13035.0
+  },
+  "Sao Paulo|BRAZIL": {
+    "city": "São Paulo",
+    "country": "BRAZIL",
+    "lang": "en",
+    "title": "São Paulo",
+    "pageid": 390875,
+    "qid": "Q174",
+    "population": 11904961.0
+  },
+  "Brasilia|BRAZIL": {
+    "city": "Brasília",
+    "country": "BRAZIL",
+    "lang": "en",
+    "title": "Brasília",
+    "pageid": 4752,
+    "qid": "Q2844",
+    "population": 2996899.0
+  },
+  "New York|USA": {
+    "city": "New York",
+    "country": "United States",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Mashad|IRAN": {
+    "city": "Mashad",
+    "country": "IRAN",
+    "lang": "en",
+    "title": "Mashhad",
+    "pageid": 406512,
+    "qid": "Q121157",
+    "population": 3208000.0
+  },
+  "Minneapolis/St Paul|USA": {
+    "city": "Minneapolis–Saint Paul",
+    "country": "United States",
+    "lang": "fr",
+    "title": "Saint Paul (Minnesota)",
+    "pageid": 22207,
+    "qid": "Q28848",
+    "population": 311527.0
+  },
+  "St Louis|USA": {
+    "city": "St. Louis",
+    "country": "United States",
+    "lang": "en",
+    "title": "St. Louis",
+    "pageid": 27687,
+    "qid": "Q38022",
+    "population": 301578.0
+  },
+  "Frankfurt|GERMANY": {
+    "city": "Frankfurt am Main",
+    "country": "GERMANY",
+    "lang": "en",
+    "title": "Frankfurt",
+    "pageid": 10992,
+    "qid": "Q1794",
+    "population": 775790.0
+  },
+  "Calcutta|INDIA": {
+    "city": "Kolkata",
+    "country": "INDIA",
+    "lang": "en",
+    "title": "Kolkata",
+    "pageid": 47905,
+    "qid": "Q1348",
+    "population": 4496694.0
+  },
+  "Medellin|COLOMBIA": {
+    "city": "Medellín",
+    "country": "COLOMBIA",
+    "lang": "en",
+    "title": "Medellín",
+    "pageid": 340197,
+    "qid": "Q48278",
+    "population": 2529403.0
+  },
+  "Portland|USA": {
+    "city": "Portland",
+    "country": "United States",
+    "lang": "en",
+    "title": "Portland, Oregon",
+    "pageid": 23503,
+    "qid": "Q6106",
+    "population": 652503.0
+  },
+  "Yellowknife|CANADA": {
+    "city": "Yellowknife",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Yellowknife",
+    "pageid": 101392,
+    "qid": "Q2061",
+    "population": 20340.0
+  },
+  "Wellington|NEW_ZEALAND": {
+    "city": "Wellington",
+    "country": "NEW ZEALAND",
+    "lang": "en",
+    "title": "Wellington",
+    "pageid": 33804,
+    "qid": "Q23661",
+    "population": 216200.0
+  },
+  "Majuro|MARSHALL_ISLANDS": {
+    "city": "Majuro",
+    "country": "MARSHALL ISLANDS",
+    "lang": "en",
+    "title": "Majuro",
+    "pageid": 57037,
+    "qid": "Q12919",
+    "population": 30000.0
+  },
+  "Papeete|FRENCH_POLYNESIA": {
+    "city": "Papeete",
+    "country": "FRENCH POLYNESIA",
+    "lang": "en",
+    "title": "Papeete",
+    "pageid": 488952,
+    "qid": "Q130800",
+    "population": 26654.0
+  },
+  "Fairbanks|USA": {
+    "city": "Fairbanks",
+    "country": "United States",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Juneau|USA": {
+    "city": "Juneau",
+    "country": "United States",
+    "lang": "en",
+    "title": "Juneau, Alaska",
+    "pageid": 87469,
+    "qid": "Q29445",
+    "population": 32255.0
+  },
+  "San Jose|COSTA_RICA": {
+    "city": "San Jose",
+    "country": "COSTA RICA",
+    "lang": "en",
+    "title": "San José, Costa Rica",
+    "pageid": 219665,
+    "qid": "Q3070",
+    "population": 335007.0
+  },
+  "Panama City|PANAMA": {
+    "city": "Panama City",
+    "country": "PANAMA",
+    "lang": "en",
+    "title": "Panama City",
+    "pageid": 57361,
+    "qid": "Q3306",
+    "population": 410354.0
+  },
+  "Boston|USA": {
+    "city": "Boston",
+    "country": "United States",
+    "lang": "en",
+    "title": "Boston",
+    "pageid": 24437894,
+    "qid": "Q100",
+    "population": 675647.0
+  },
+  "Santiago|CHILE": {
+    "city": "Santiago",
+    "country": "CHILE",
+    "lang": "en",
+    "title": "Santiago",
+    "pageid": 51572,
+    "qid": "Q2887",
+    "population": 6257516.0
+  },
+  "Washington|USA": {
+    "city": "Washington",
+    "country": "United States",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "San Francisco|USA": {
+    "city": "San Francisco",
+    "country": "United States",
+    "lang": "en",
+    "title": "San Francisco",
+    "pageid": 49728,
+    "qid": "Q62",
+    "population": 873965.0
+  },
+  "Suva|FIJI": {
+    "city": "Suva",
+    "country": "FIJI",
+    "lang": "en",
+    "title": "Suva",
+    "pageid": 42904,
+    "qid": "Q38807",
+    "population": 88271.0
+  },
+  "Sydney|AUSTRALIA": {
+    "city": "Sydney",
+    "country": "AUSTRALIA",
+    "lang": "en",
+    "title": "Sydney",
+    "pageid": 27862,
+    "qid": "Q3130",
+    "population": 5450496.0
+  },
+  "Las Palmas|SPAIN": {
+    "city": "Las Palmas",
+    "country": "SPAIN",
+    "lang": "fr",
+    "title": "Las Palmas de Grande Canarie",
+    "pageid": 460968,
+    "qid": "Q11974",
+    "population": 380436.0
+  },
+  "Denpasar Bali|INDONESIA": {
+    "city": "Denpasar Bali",
+    "country": "INDONESIA",
+    "lang": "en",
+    "title": "Denpasar",
+    "pageid": 542692,
+    "qid": "Q11506",
+    "population": 670210.0
+  },
+  "Fuerteventura|SPAIN": {
+    "city": "Fuerteventura",
+    "country": "SPAIN",
+    "lang": "en",
+    "title": "Fuerteventura",
+    "pageid": 11475,
+    "qid": "Q192534",
+    "population": 127043.0
+  },
+  "Leeds Bradford|UNITED_KINGDOM": {
+    "city": "Leeds Bradford",
+    "country": "United Kingdom",
+    "lang": "fr",
+    "title": "Royaume-Uni",
+    "pageid": 2551,
+    "qid": "Q145",
+    "population": 67326569.0
+  },
+  "Euroairport|SWITZERLAND": {
+    "city": "Euroairport",
+    "country": "SWITZERLAND",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Malta|MALTA": {
+    "city": "Malta",
+    "country": "MALTA",
+    "lang": "en",
+    "title": "Malta",
+    "pageid": 19137,
+    "qid": "Q233",
+    "population": 553214.0
+  },
+  "Palma Mallorca|SPAIN": {
+    "city": "Palma Mallorca",
+    "country": "SPAIN",
+    "lang": "en",
+    "title": "Palma de Mallorca",
+    "pageid": 74592,
+    "qid": "Q8826",
+    "population": 431521.0
+  },
+  "Tenerife|SPAIN": {
+    "city": "Tenerife",
+    "country": "SPAIN",
+    "lang": "en",
+    "title": "Santa Cruz de Tenerife",
+    "pageid": 300063,
+    "qid": "Q14328",
+    "population": 211359.0
+  },
+  "Neuquen|ARGENTINA": {
+    "city": "Neuquen",
+    "country": "ARGENTINA",
+    "lang": "en",
+    "title": "Neuquén",
+    "pageid": 592845,
+    "qid": "Q44239",
+    "population": 288896.0
+  },
+  "Cordoba|ARGENTINA": {
+    "city": "Cordoba",
+    "country": "ARGENTINA",
+    "lang": "en",
+    "title": "Córdoba, Argentina",
+    "pageid": 241269,
+    "qid": "Q44210",
+    "population": 1329604.0
+  },
+  "Tamatave|MADAGASCAR": {
+    "city": "Tamatave",
+    "country": "MADAGASCAR",
+    "lang": "en",
+    "title": "Toamasina",
+    "pageid": 1497539,
+    "qid": "Q178067",
+    "population": 225116.0
+  },
+  "Rabaul|PAPUA_NEW_GUINEA": {
+    "city": "Rabaul",
+    "country": "PAPUA NEW GUINEA",
+    "lang": "en",
+    "title": "Rabaul",
+    "pageid": 307637,
+    "qid": "Q218768",
+    "population": 7024.0
+  },
+  "Cologne|GERMANY": {
+    "city": "Cologne",
+    "country": "GERMANY",
+    "lang": "en",
+    "title": "Cologne",
+    "pageid": 6187,
+    "qid": "Q365",
+    "population": 1087353.0
+  },
+  "Majunga|MADAGASCAR": {
+    "city": "Majunga",
+    "country": "MADAGASCAR",
+    "lang": "fr",
+    "title": "Mahajanga",
+    "pageid": 445796,
+    "qid": "Q218753",
+    "population": 166384.0
+  },
+  "Ekaterinburg|RUSSIA": {
+    "city": "Ekaterinburg",
+    "country": "RUSSIA",
+    "lang": "en",
+    "title": "Yekaterinburg",
+    "pageid": 66524,
+    "qid": "Q887",
+    "population": 1468833.0
+  },
+  "Bangalore|INDIA": {
+    "city": "Bangalore",
+    "country": "INDIA",
+    "lang": "en",
+    "title": "Bengaluru",
+    "pageid": 44275267,
+    "qid": "Q1355",
+    "population": 12327000.0
+  },
+  "Lanzarote|SPAIN": {
+    "city": "Lanzarote",
+    "country": "SPAIN",
+    "lang": "en",
+    "title": "Lanzarote",
+    "pageid": 304185,
+    "qid": "Q182432",
+    "population": 163467.0
+  },
+  "Asuncion|PARAGUAY": {
+    "city": "Asuncion",
+    "country": "PARAGUAY",
+    "lang": "en",
+    "title": "Asunción",
+    "pageid": 56836,
+    "qid": "Q2933",
+    "population": 462241.0
+  },
+  "Malaga|SPAIN": {
+    "city": "Malaga",
+    "country": "SPAIN",
+    "lang": "en",
+    "title": "Málaga",
+    "pageid": 184763,
+    "qid": "Q8851",
+    "population": 591637.0
+  },
+  "Cartagena|COLOMBIA": {
+    "city": "Cartagena",
+    "country": "COLOMBIA",
+    "lang": "en",
+    "title": "Cartagena, Colombia",
+    "pageid": 63927,
+    "qid": "Q657461",
+    "population": 914552.0
+  },
+  "Geneva|SWITZERLAND": {
+    "city": "Geneva",
+    "country": "SWITZERLAND",
+    "lang": "en",
+    "title": "Geneva",
+    "pageid": 12521,
+    "qid": "Q71",
+    "population": 206635.0
+  },
+  "Linkoping|SWEDEN": {
+    "city": "Linkoping",
+    "country": "SWEDEN",
+    "lang": "en",
+    "title": "Linköping",
+    "pageid": 132197,
+    "qid": "Q25413",
+    "population": 116851.0
+  },
+  "Isle of Man|UNITED_KINGDOM": {
+    "city": "Isle of Man",
+    "country": "United Kingdom",
+    "lang": "en",
+    "title": "Isle of Man",
+    "pageid": 14727,
+    "qid": "Q9676",
+    "population": 84523.0
+  },
+  "Kuwait|KUWAIT": {
+    "city": "Kuwait",
+    "country": "KUWAIT",
+    "lang": "en",
+    "title": "Kuwait",
+    "pageid": 7515890,
+    "qid": "Q817",
+    "population": 4464000.0
+  },
+  "Gothenburg|SWEDEN": {
+    "city": "Gothenburg",
+    "country": "SWEDEN",
+    "lang": "en",
+    "title": "Gothenburg",
+    "pageid": 11861,
+    "qid": "Q25287",
+    "population": 538019.0
+  },
+  "Nuremberg|GERMANY": {
+    "city": "Nuremberg",
+    "country": "GERMANY",
+    "lang": "en",
+    "title": "Nuremberg",
+    "pageid": 21287,
+    "qid": "Q2090",
+    "population": 526091.0
+  },
+  "Bahrain|BAHRAIN": {
+    "city": "Bahrain",
+    "country": "BAHRAIN",
+    "lang": "en",
+    "title": "Bahrain",
+    "pageid": 18933277,
+    "qid": "Q398",
+    "population": 1569666.0
+  },
+  "Billund|DENMARK": {
+    "city": "Billund",
+    "country": "DENMARK",
+    "lang": "en",
+    "title": "Billund, Denmark",
+    "pageid": 1165981,
+    "qid": "Q1701099",
+    "population": 6194.0
+  },
+  "Adler/Sochi|RUSSIA": {
+    "city": "Adler/Sochi",
+    "country": "RUSSIA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Jersey|AUSTRALIA": {
+    "city": "Jersey",
+    "country": "AUSTRALIA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Metz/Nancy|FRANCE": {
+    "city": "Metz/Nancy",
+    "country": "FRANCE",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Kiev|UKRAINE": {
+    "city": "Kiev",
+    "country": "UKRAINE",
+    "lang": "en",
+    "title": "Kyiv",
+    "pageid": 585629,
+    "qid": "Q1899",
+    "population": 2952301.0
+  },
+  "Lille|FRANCE": {
+    "city": "Lille",
+    "country": "FRANCE",
+    "lang": "en",
+    "title": "Lille",
+    "pageid": 50116,
+    "qid": "Q648",
+    "population": 238695.0
+  },
+  "Ujung Pandang|INDONESIA": {
+    "city": "Ujung Pandang",
+    "country": "INDONESIA",
+    "lang": null,
+    "title": null,
+    "pageid": null,
+    "qid": null,
+    "population": null
+  },
+  "Iqaluit|CANADA": {
+    "city": "Iqaluit",
+    "country": "CANADA",
+    "lang": "en",
+    "title": "Iqaluit",
+    "pageid": 14582,
+    "qid": "Q2030",
+    "population": 7429.0
+  },
+  "Bodo|NORWAY": {
+    "city": "Bodo",
+    "country": "NORWAY",
+    "lang": "en",
+    "title": "Bodø Municipality",
+    "pageid": 178506,
+    "qid": "Q221119",
+    "population": 53725.0
+  },
+  "Nadi|FIJI": {
+    "city": "Nadi",
+    "country": "FIJI",
+    "lang": "fr",
+    "title": "Fidji",
+    "pageid": 1102,
+    "qid": "Q712",
+    "population": 926276.0
+  }
+}
